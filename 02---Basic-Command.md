@@ -10,3 +10,9 @@
 - php artisan migrate
 - php artisan db:seed
 - php artisan make:controller your-controller
+
+## Migration Command
+`php artisan migrate:install`
+`php artisan migrate
+`php artisan migrate:rollback`
+`php artisan migrate:status`
