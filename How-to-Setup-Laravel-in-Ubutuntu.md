@@ -6,4 +6,8 @@
 
 ## Install Homestead in Ubuntu
 
+### Symbolic-Link
+
+- `ln -s dir/second_dir/{name} /user/bin/{name}`
+
 
