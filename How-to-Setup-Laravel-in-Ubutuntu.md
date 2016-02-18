@@ -8,6 +8,6 @@
 
 ### Symbolic-Link
 
-- `ln -s dir/second_dir/{name} /user/bin/{name}`
+- `ln -s dir/second_dir/{name} /usr/bin/{name}`
 
 
