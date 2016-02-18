@@ -1,6 +1,6 @@
-# Install And Configure PHP in Ubuntu
+## How to install Laravel in Ubuntu
 
-## Install PHP in Ubuntu
+## I. Install PHP in Ubuntu
 
 ### 1. Install PHP
 
@@ -16,13 +16,14 @@
 ### 3. Install MySql
 
 - `$ apt-get install mysql-server php5-mysql`
+
 ### 4. Install Composer
 
 - `$ curl -sS https://getcomposer.org/installer | php`
 - `$ sudo mv composer.phar /usr/local/bin/composer`
 - `$ sudo chmod +x /usr/local/bin/composer`
 
-## Install Homestead in Ubuntu
+## II. Install Homestead in Ubuntu
 
 ### Symbolic-Link
 
