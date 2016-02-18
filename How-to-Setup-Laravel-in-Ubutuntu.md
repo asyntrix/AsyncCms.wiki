@@ -1,8 +1,26 @@
 # Install And Configure PHP in Ubuntu
 
 ## Install PHP in Ubuntu
-- `sudo apt-get install python-software-properties `
-- `sudo apt-get-repository ppa:ondrej/php5`
+
+### 1. Install PHP
+
+- `$ sudo apt-get install python-software-properties`
+- `$ sudo add-apt-repository ppa:ondrej/php5`
+- `$ sudo apt-get update`
+- `$ sudo apt-get install -y php5 php5-mcrypt php5-gd`
+
+### 2. Install Apache2
+
+- `$ apt-get install apache2 libapache2-mod-php5`
+
+### 3. Install MySql
+
+- `$ apt-get install mysql-server php5-mysql`
+### 4. Install Composer
+
+- `$ curl -sS https://getcomposer.org/installer | php`
+- `$ sudo mv composer.phar /usr/local/bin/composer`
+- `$ sudo chmod +x /usr/local/bin/composer`
 
 ## Install Homestead in Ubuntu
 
