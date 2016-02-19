@@ -25,6 +25,10 @@
 
 ## II. Install Homestead in Ubuntu
 
+- download vagrant from official web site.
+- `vagrant box add laravel/homestead`
+- Choose your prefer box
+
 ### Symbolic-Link
 
 - `ln -s dir/second_dir/{name} /usr/bin/{name}`
